@@ -4,7 +4,7 @@
 
 <br />
 
-### Full-Stack & Mobile Developer · Open Source · Bitcoin ⚡
+### Full-Stack & Mobile Developer · Open Source
 
 Building software and taking side projects way further than necessary.
 
@@ -18,14 +18,16 @@ Building software and taking side projects way further than necessary.
 
 ## About
 
-I'm a **full-stack and mobile developer**. Most of the time I'm somewhere between web, mobile, Linux, self-hosting, developer tooling and infrastructure.
+I'm an independent **full-stack and mobile developer** based in Italy, working primarily with TypeScript, React, Next.js, Node.js and React Native.
 
-I tend to build things because I need them, because existing solutions annoy me, or simply because figuring out how something works sounded like a good idea at the time.
+My interests extend beyond application development into software architecture, Linux, self-hosting, infrastructure and developer tooling.
 
-That has somehow led to apps, libraries, Linux tooling, P2P experiments, infrastructure, hardware poking and the occasional piece of Rust.
+I tend to build things because I need them, because existing solutions annoy me, or simply because I want to understand how something works.
 
-Lately I've been spending more time around **Bitcoin, Lightning and payment infrastructure**, along with local-first software, privacy and systems that give users more control over their stuff.
+I'm an **AI-first developer**, building and maintaining my own agent infrastructure for software development, research, code review and automation.
 
-I automate more than I probably should, run Linux on almost everything, and use AI agents heavily in how I build software.
+I'm particularly interested in open-source software, distributed systems, local-first applications, privacy and technologies that give users more control over their own infrastructure.
 
-I also build and maintain open-source projects, self-hosted infrastructure and whatever else happens to become the next rabbit hole.
+I run Linux on almost everything, self-host whenever possible, and have a habit of turning small experiments into unnecessarily ambitious projects.
+
+**Available for remote freelance and B2B opportunities.**
